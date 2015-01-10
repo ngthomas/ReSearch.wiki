@@ -25,13 +25,14 @@ Required dataset:
  
 * keeps track all of the user's feedback
 * 
-This takes in Query Keyword
+
 
 
 
  
 ### [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py) 
 
+i.e. python scholar.py -A "-p90 -WAF1 +p53"
 * Limitations: Some of the abstracts are shortened and it only looks up to top 20 articles. 
 * input : Query keyword (str)    
 * Output: Title, citations, Years
@@ -46,7 +47,7 @@ This takes in Query Keyword
 ### Gene Ontology (GO) search module
 
 * function: parse the GO's obo file   
-* input : KEYWORD[str], degree of association[int]    
+* input : keyword [str], degree of association [int]    
 * output : a list of synonyms within given degree of association [comma-separated]     
    
 ### Gene Homology explore module
