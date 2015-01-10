@@ -35,7 +35,7 @@ This takes in Query Keyword
 * Limitations: Some of the abstracts are shortened and it only looks up to top 20 articles. 
 * input : Query keyword (str)    
 * Output: Title, citations, Years
-* Status: Completed :+1: 
+* Status: Completed 
 
 ### NCBI Journal search module 
 
