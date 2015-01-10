@@ -13,14 +13,18 @@ Required dataset:
 
 1 . Google Scholar api (https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
 
-INPUT: KEYWORD
+INPUT: KEYWORD  
 OUTPUT: CSV file  
 
-2 . biopython-based module 
-
-INPUT: Journal_title
+2 . biopython-based module   
+   
+INPUT: Journal_title[str]
 Return: Full Abstract & Keywords 
-
+   
 3. Gene Ontology 
 
+Requirement: Need to parse the obo file 
+INPUT: KEYWORD[str], degree of association[int]
+OUTPUT: a list of synonyms within given degree of association [comma-separated]  
  
+
