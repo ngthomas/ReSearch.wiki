@@ -4,8 +4,9 @@
 
 1. From the user's interface (UI), **SEARCH QUERY(SQ)** are passed onto the **Learning module**
 2. The **Learning module** returns a list of literature (with title, abstract, and other info)
-3. The User provides feedback (boolean: Yay or nay, along with Journal_Name) back to the **Learning Module**
+3. User provides feedback (boolean: Yay or nay, along with Journal_Name) back to the **Learning Module**
 4. Repeat Step 2 based on feedback
+
 
  
 
@@ -18,6 +19,13 @@ In respect to python module:
 Required dataset:
 * [Gene Ontology](http://geneontology.org/page/download-ontology)
  
+## Module
+
+### Learning Module:
+   
+This takes in Query Keyword
+
+
 
  
 ### [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
@@ -37,4 +45,10 @@ Required dataset:
 * function: parse the GO's obo file   
 * input : KEYWORD[str], degree of association[int]    
 * output : a list of synonyms within given degree of association [comma-separated]     
- 
+   
+### Gene Homology module
+
+* input: 
+* output:
+
+### 
