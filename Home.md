@@ -30,8 +30,9 @@ This takes in Query Keyword
 
 
  
-### [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
+### [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py) 
 
+* Limitations: Some of the abstracts are shortened and it only looks up to top 20 articles. 
 * input : Query keyword (str)    
 * Output: Title, citations, Years
 * Status: Completed :+1: 
@@ -50,12 +51,11 @@ This takes in Query Keyword
    
 ### Gene Homology explore module
 
-* purpose: if genes are recommended
-* input: 
-* output: recommends 
+* purpose: this module returns a list of homologous genes 
+* input: GENE Name, species
+* output: genes (ranked by similarity, besides its own)
 
 ### GEO explore module
 
 ### SCOP (structural Classification module)
-
 
