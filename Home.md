@@ -10,7 +10,7 @@ Required dataset:
  
 
  
-## [Google Scholar api](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
+## [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
 
 INPUT: KEYWORD  
 OUTPUT: CSV file  
