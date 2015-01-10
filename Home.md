@@ -9,7 +9,7 @@ Required dataset:
 * [Gene Ontology](http://geneontology.org/page/download-ontology)
  
 
-0. Core 
+0 . Core 
 
 1 . Google Scholar api (https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
 
