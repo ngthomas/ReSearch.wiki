@@ -16,12 +16,13 @@ Required dataset:
 INPUT: KEYWORD  
 OUTPUT: CSV file  
 
-2 . biopython-based module   
-   
+2 . NCBI datasearch   
+
+Requirement: Biopython module    
 INPUT: Journal_title[str]
 Return: Full Abstract & Keywords 
    
-3. Gene Ontology 
+3 . Gene Ontology 
 
 Requirement: Need to parse the obo file 
 INPUT: KEYWORD[str], degree of association[int]
