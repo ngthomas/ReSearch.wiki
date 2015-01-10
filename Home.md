@@ -2,9 +2,9 @@
 
 ### Scheme
 
-1. From the user's interface (UI), **SEARCH QUERY(SQ)** are passed onto the **Core module**
-2. The **CORE module** returns a list of literature (with title, abstract, and other info)
-3. The User provides feedback (boolean: Yay or nay, along with Journal_Name) back to the **Core Module**
+1. From the user's interface (UI), **SEARCH QUERY(SQ)** are passed onto the **Learning module**
+2. The **Learning module** returns a list of literature (with title, abstract, and other info)
+3. The User provides feedback (boolean: Yay or nay, along with Journal_Name) back to the **Learning Module**
 4. Repeat Step 2 based on feedback
 
  
