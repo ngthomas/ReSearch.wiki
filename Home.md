@@ -1,6 +1,6 @@
 
 
-What is needed to be install:
+## Dependencies:
 In respect to python module:
 * Biopython
 * Beautiful Soup to support scholar.py
@@ -10,21 +10,21 @@ Required dataset:
  
 
  
-## [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
+### [Google Scholar API](https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
 
-INPUT: KEYWORD  
-OUTPUT: CSV file  
+* input : Query keyword (str)    
+* Output: Title, citations, Years
 
-## NCBI Journal search module 
+### NCBI Journal search module 
 
-Requirement: Biopython module    
-INPUT: Journal_title[str]
-Return: Full Abstract & Keywords 
+* dependencies : Bio-python module    
+* input: Journal_title (str)   
+* output: abstract, Keywords 
    
-## Gene Ontology search module
+### Gene Ontology (GO) search module
 
-Requirement: Need to parse the obo file 
-INPUT: KEYWORD[str], degree of association[int]
-OUTPUT: a list of synonyms within given degree of association [comma-separated]  
+* function: parse the GO's obo file   
+* input : KEYWORD[str], degree of association[int]    
+* output : a list of synonyms within given degree of association [comma-separated]     
  
 
