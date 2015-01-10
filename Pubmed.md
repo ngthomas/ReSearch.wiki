@@ -22,4 +22,7 @@ handle = efetch(db='pubmed', id='25547596', retmode='text', rettype='abstract')
 
 print handle.read()
 
+Query paper id abstract by title
+
+handle = Entrez.esearch(db="pubmed", term="Cancer phenotype correlates with constitutional TP53", field="Title")
 
