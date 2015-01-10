@@ -22,7 +22,9 @@ Required dataset:
 ## Module
 
 ### Learning Module:
-   
+ 
+* keeps track all of the user's feedback
+* 
 This takes in Query Keyword
 
 
@@ -46,9 +48,14 @@ This takes in Query Keyword
 * input : KEYWORD[str], degree of association[int]    
 * output : a list of synonyms within given degree of association [comma-separated]     
    
-### Gene Homology module
+### Gene Homology explore module
 
+* purpose: if genes are recommended
 * input: 
-* output:
+* output: recommends 
 
-### 
+### GEO explore module
+
+### SCOP (structural Classification module)
+
+
