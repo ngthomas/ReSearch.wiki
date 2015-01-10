@@ -1,6 +1,16 @@
 
 
-## Dependencies:
+### Scheme
+
+1. From the user's interface (UI), **SEARCH QUERY(SQ)** are passed onto the **Core module**
+2. The **CORE module** returns a list of literature (with title, abstract, and other info)
+3. The User provides feedback (boolean: Yay or nay, along with Journal_Name) back to the **Core Module**
+4. Repeat Step 2 based on feedback
+
+ 
+
+
+### Dependencies:
 In respect to python module:
 * Biopython
 * Beautiful Soup to support scholar.py
@@ -14,6 +24,7 @@ Required dataset:
 
 * input : Query keyword (str)    
 * Output: Title, citations, Years
+* Status: Completed :+1: 
 
 ### NCBI Journal search module 
 
@@ -27,4 +38,3 @@ Required dataset:
 * input : KEYWORD[str], degree of association[int]    
 * output : a list of synonyms within given degree of association [comma-separated]     
  
-
