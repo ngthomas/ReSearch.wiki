@@ -9,20 +9,19 @@ Required dataset:
 * [Gene Ontology](http://geneontology.org/page/download-ontology)
  
 
-0 . Core 
-
-1 . Google Scholar api (https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
+ 
+## Google Scholar api (https://github.com/ckreibich/scholar.py/blob/master/scholar.py)
 
 INPUT: KEYWORD  
 OUTPUT: CSV file  
 
-2 . NCBI datasearch   
+## NCBI Journal search module 
 
 Requirement: Biopython module    
 INPUT: Journal_title[str]
 Return: Full Abstract & Keywords 
    
-3 . Gene Ontology 
+## Gene Ontology search module
 
 Requirement: Need to parse the obo file 
 INPUT: KEYWORD[str], degree of association[int]
