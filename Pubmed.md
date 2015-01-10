@@ -10,10 +10,16 @@ http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS5093
 
 How to get abstract from PubMed:
 
+from Bio.Entrez import efetch
+
 handle = Entrez.esearch(db="pubmed", term="orchid", retmax=4)
+
 record = Entrez.read(handle)
+
 idlist = record["IdList"]
+
 handle = efetch(db='pubmed', id='25547596', retmode='text', rettype='abstract')
+
 print handle.read()
 
 
