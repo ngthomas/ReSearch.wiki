@@ -8,7 +8,7 @@ Find the PubMed id associated with GEO dataset:
 `http://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS5093`
 
 
-How to get abstract from PubMed (BioPython):
+How to run query for papers in PubMed (BioPython):
 
 `from Bio.Entrez import efetch`
 
